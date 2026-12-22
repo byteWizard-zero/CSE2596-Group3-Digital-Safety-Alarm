@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Exact I/O Planner pin constraints extracted from fpga_project/Group03_Safety_Alarm.ffpga (Renesas SLG47910V ForgeFPGA) -->
+<io-spec-tool>
+            <records filter="16">
+                <record id="IOB_t[0:0]_xy[0:24]_out0">
+                    <port-name>alarm_out</port-name>
+                </record>
+                <record id="IOB_t[0:0]_xy[0:24]_out1">
+                    <port-name>alarm_out_en</port-name>
+                </record>
+                <record id="IOB_t[0:0]_xy[0:6]_in0">
+                    <port-name>sw3</port-name>
+                </record>
+                <record id="IOB_t[0:0]_xy[0:7]_out0">
+                    <port-name>led_safe</port-name>
+                </record>
+                <record id="IOB_t[0:0]_xy[0:7]_out1">
+                    <port-name>led_safe_en</port-name>
+                </record>
+                <record id="IOB_t[0:0]_xy[31:4]_in0">
+                    <port-name>sw2</port-name>
+                </record>
+                <record id="IOB_t[0:0]_xy[31:5]_in0">
+                    <port-name>sw1</port-name>
+                </record>
+            </records>
+        </io-spec-tool>
+        

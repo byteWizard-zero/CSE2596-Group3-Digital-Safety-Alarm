@@ -1,0 +1,16 @@
+# Simulation & temporary waveform artifacts
+*.vcd
+*.vvp
+*.lxt
+*.lxt2
+*.fst
+
+# Python / Thonny caches
+__pycache__/
+*.py[cod]
+
+# OS / Office temporary lock files
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*

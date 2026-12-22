@@ -1,0 +1,8 @@
+Signal_Name,Direction,Shrike_Lite_Pin,ForgeFPGA_Pad,IOB_Constraint_ID,External_Hardware_Connection
+sw1,Input,F17,GPIO17_IN,IOB_t[0:0]_xy[31:5]_in0,Zone 1 tactile switch + 10 kOhm pull-down to GND
+sw2,Input,F18,GPIO18_IN,IOB_t[0:0]_xy[31:4]_in0,Zone 2 tactile switch + 10 kOhm pull-down to GND
+sw3,Input,F0,GPIO0_IN,IOB_t[0:0]_xy[0:6]_in0,Zone 3 tactile switch + 10 kOhm pull-down to GND
+led_safe,Output,F1,GPIO1_OUT,IOB_t[0:0]_xy[0:7]_out0,220 Ohm resistor -> Green SAFE LED (+) -> GND
+led_safe_en,Output_OE,F1,GPIO1_OE,IOB_t[0:0]_xy[0:7]_out1,Internal tie-high (1'b1) active-HIGH pad driver enable
+alarm_out,Output,F7,GPIO7_OUT,IOB_t[0:0]_xy[0:24]_out0,220 Ohm -> Red ALARM LED; 1 kOhm -> BC547 NPN Base (Active Buzzer)
+alarm_out_en,Output_OE,F7,GPIO7_OE,IOB_t[0:0]_xy[0:24]_out1,Internal tie-high (1'b1) active-HIGH pad driver enable
