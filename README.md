@@ -11,7 +11,7 @@ A deterministic, zero-clock **3-Zone Real-Time Digital Safety Alarm System** des
 
 ## Video Demonstration
 
-> **YouTube Demo Link:** `[INSERT YOUR UNLISTED YOUTUBE VIDEO LINK HERE]` *(Replace this placeholder with your 3–5 minute YouTube hardware demonstration URL before final submission.)*
+> **YouTube Demo Link:** `https://youtu.be/oFigJ5WCd-8` 
 
 ---
 
@@ -34,8 +34,10 @@ A deterministic, zero-clock **3-Zone Real-Time Digital Safety Alarm System** des
 
 Safety-critical hazard monitoring across multiple independent zones (industrial enclosures, labs, server racks) demands instantaneous parallel evaluation without software polling latency or microcontroller firmware freeze risks. By implementing the alert decision network purely in combinational FPGA hardware using universal **NAND** and **NOR** gates, all three zone inputs (`sw1`, `sw2`, `sw3`) are evaluated concurrently in nanoseconds with strictly mutually exclusive outputs:
 
-* **Safe State (`000`):** All zones clear $ightarrow$ **Green SAFE LED ON** (`F1`), Red LED & Active Buzzer **OFF** (`F7`).
-* **Fault States (`001` – `111`):** Any 1, 2, or all 3 zones triggered $ightarrow$ Green LED **OFF**, **Red ALARM LED ON**, and **BC547-driven 3.3 V Active Buzzer ON**.
+* **Safe State (`000`):** All zones clear $
+ightarrow$ **Green SAFE LED ON** (`F1`), Red LED & Active Buzzer **OFF** (`F7`).
+* **Fault States (`001` – `111`):** Any 1, 2, or all 3 zones triggered $
+ightarrow$ Green LED **OFF**, **Red ALARM LED ON**, and **BC547-driven 3.3 V Active Buzzer ON**.
 
 ---
 
